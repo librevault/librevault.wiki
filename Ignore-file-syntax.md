@@ -12,8 +12,8 @@ Trailing spaces from the left are ignored (now, if you need gitignore-style esca
 Commentary lines start with `#` character and may only occupy the whole line. (there is no escaping of `#` character now, file an issue if you want one)  
 Empty lines are ignored.
 
-Example
--------
+Examples
+--------
     # This is an example of lvignore file
     #
     # This is a comment
